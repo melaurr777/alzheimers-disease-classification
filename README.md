@@ -18,3 +18,4 @@ The best conventional model was TF-IDF Logistic Regression. The best neural netw
 The original dataset is not included in this repository because it was supplied as part of module/assignment materials. The project uses pre-extracted features from the ADReSS Alzheimer’s Dementia Recognition through Spontaneous Speech Challenge.
 
 ## Tools used
+Python, pandas, scikit-learn, TensorFlow/Keras, matplotlib, seaborn and AIF360.
